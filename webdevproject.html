@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone Site</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color:#e3e6e6;
+        }
+
+        
+        header{
+            background:#131921;
+            color:white;
+            padding:10px 20px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+        }
+
+        .logo{
+            font-size:24px;
+            font-weight:bold;
+            color:#ff9900;
+        }
+
+        .search-box{
+            flex:1;
+            margin:0 20px;
+            display:flex;
+        }
+
+        .search-box input{
+            width:100%;
+            padding:10px;
+            border:none;
+        }
+
+        .search-box button{
+            background:#febd69;
+            border:none;
+            padding:10px 15px;
+            cursor:pointer;
+        }
+
+        .header-links{
+            display:flex;
+            gap:20px;
+            font-size:14px;
+        }
+
+        
+        nav{
+            background:#232f3e;
+            color:white;
+            padding:10px 20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-right:15px;
+            font-size:14px;
+        }
+
+        
+        .hero{
+            background:url('https://blog.woohoo.in/wp-content/uploads/2024/07/Amazon-prime-voucher-offer.jpg') center/cover;
+            height:300px;
+            }
+        
+          .iphone-grid{
+         display: grid;
+          grid-template-columns: repeat(2, 1fr);
+           gap: 15px;
+           }
+
+         .iphone-item{
+         text-align: center;
+         }
+
+         .iphone-item h4{
+         font-size: 14px;
+         margin-bottom: 5px;
+          }
+
+        .iphone-item img{
+        width: 100%;
+         height: 120px;
+         object-fit: cover;
+        }
+        
+        .products{
+            display:grid;
+            grid-template-columns: repeat(4,1fr);
+            gap:20px;
+            padding:20px;
+        }
+
+        .card{
+            background:white;
+            padding:15px;
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            font-size:16px;
+            margin:10px 0;
+        }
+
+        .card p{
+            color:#007185;
+            font-size:14px;
+        }
+
+        
+        footer{
+            background:#131921;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:20px;
+        }
+
+        @media(max-width:900px){
+            .products{
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+
+        @media(max-width:500px){
+            .products{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">amazon</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search Amazon.in">
+        <button>Search</button>
+    </div>
+
+    <div class="header-links">
+        <div>Hello, Sign in</div>
+        <div>Returns & Orders</div>
+        <div>🛒</div>
+    </div>
+</header>
+
+<nav>
+    <a href="#">All</a>
+    <a href="#">Best Sellers</a>
+    <a href="#">Mobiles</a>
+    <a href="#">Fashion</a>
+    <a href="#">Electronics</a>
+    <a href="#">Prime</a>
+</nav>
+
+<div class="hero"></div>
+
+<section class="products">
+    <div class="card">
+        <h3>Electronics</h3>
+<div class="iphone-grid">
+    <div class="iphone-item">
+        <h4>iPhone 15</h4>
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+    </div>
+
+    <div class="iphone-item">
+        <h4>iPhone 14</h4>
+        <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5">
+    </div>
+
+    <div class="iphone-item">
+        <h4>iPhone 13</h4>
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+    </div>
+
+    <div class="iphone-item">
+        <h4>iPhone 12</h4>
+        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab">
+    </div>
+</div>
+</div>
+    <div class="card">
+<h3>Fashion Deals</h3>
+<img src="https://images.unsplash.com/photo-1521334884684-d80222895322">
+<p>Shop now</p>
+</div>     
+    <div class="card">
+        <h3>Home & Kitchen</h3>
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+        <p>Shop now</p>
+    </div>
+    <div class="card">
+        <h3>Beauty</h3>
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+        <p>Shop now</p>
+    </div>
+</section>
+
+<footer class="amazon-footer">
+  <div class="back-to-top">Back to top</div>
+
+  <div class="footer-links">
+    <div>
+      <h4>Get to Know Us</h4>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Press Releases</a>
+      <a href="#">Amazon Science</a>
+    </div>
+
+    <div>
+      <h4>Connect with Us</h4>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+    </div>
+
+    <div>
+      <h4>Make Money with Us</h4>
+      <a href="#">Sell on Amazon</a>
+      <a href="#">Sell under Amazon Accelerator</a>
+      <a href="#">Protect and Build Your Brand</a>
+      <a href="#">Amazon Global Selling</a>
+    </div>
+
+    <div>
+      <h4>Let Us Help You</h4>
+      <a href="#">Your Account</a>
+      <a href="#">Returns Centre</a>
+      <a href="#">100% Purchase Protection</a>
+      <a href="#">Help</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025, Amazon Clone by You</p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
